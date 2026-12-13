@@ -148,11 +148,19 @@ Uma área passa para 🟩 quando eu consigo, sem tutorial:
 
 ## Organização do repositório
 
-A estrutura de pastas vai crescer junto com os estudos. A ideia inicial:
+Cada pasta reúne anotações e exercícios de um grupo de áreas do mapa.
 
-```
-/
-├── README.md        este mapa
-├── anotacoes/       resumos e explicações com minhas palavras, por área
-└── projetos/        projetos práticos, do mais simples ao mais completo
-```
+| Pasta | Áreas do mapa |
+| --- | --- |
+| [`fundamentos/`](fundamentos/) | 1, 5 |
+| [`linguagens/`](linguagens/) | 2 |
+| [`sistemas-e-redes/`](sistemas-e-redes/) | 4 |
+| [`poo-e-design/`](poo-e-design/) | 6, 17 |
+| [`frontend/`](frontend/) | 7 |
+| [`banco-de-dados/`](banco-de-dados/) | 8, 10, 16 |
+| [`backend/`](backend/) | 9 |
+| [`testes/`](testes/) | 11 |
+| [`seguranca/`](seguranca/) | 12 |
+| [`devops/`](devops/) | 3, 13, 14, 15, 18, 19 |
+| [`projetos/`](projetos/) | projetos práticos que juntam várias áreas; também é onde a área 20 acontece |
+| [`notas/`](notas/) | revisões, avaliações e acompanhamento da rotina de estudos |

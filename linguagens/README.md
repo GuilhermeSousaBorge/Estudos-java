@@ -7,3 +7,7 @@ O que vai aqui:
 - Pequenos exemplos e exercícios de recursos da linguagem (coleções, streams, async, generics etc.).
 
 Projetos completos não ficam aqui: vão em `projetos/`.
+
+## Linguagens em estudo
+
+- [`java/`](java/): começando pelo módulo [01-fundamentos](java/01-fundamentos/).

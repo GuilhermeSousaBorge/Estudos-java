@@ -30,12 +30,12 @@ Para mudar um status, basta editar a tabela abaixo e trocar o ícone.
 
 | # | Área | Nível | Status | Pré-requisitos |
 | --- | --- | :---: | :---: | --- |
-| 1 | Lógica de programação e algoritmos | F | ⬜ Não iniciado | — |
-| 2 | Linguagens de programação e paradigmas | F | ⬜ Não iniciado | 1 |
+| 1 | Lógica de programação e algoritmos | F | 🟨 Estudando | — |
+| 2 | Linguagens de programação e paradigmas | F | 🟨 Estudando | 1 |
 | 3 | Git e controle de versão | F | ⬜ Não iniciado | — |
 | 4 | Sistemas operacionais e redes (terminal, HTTP, DNS) | F | ⬜ Não iniciado | — |
 | 5 | Estruturas de dados e complexidade | F | ⬜ Não iniciado | 1, 2 |
-| 6 | Programação orientada a objetos e princípios de design | F | ⬜ Não iniciado | 2 |
+| 6 | Programação orientada a objetos e princípios de design | F | 🟨 Estudando | 2 |
 | 7 | Desenvolvimento frontend e interfaces | F | ⬜ Não iniciado | 2, 4 |
 | 8 | Bancos de dados relacionais (SQL) | F | ⬜ Não iniciado | 1 |
 | 9 | Desenvolvimento backend e APIs | F | ⬜ Não iniciado | 2, 4, 6 |
